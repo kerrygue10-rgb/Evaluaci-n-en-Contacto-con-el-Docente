@@ -26,4 +26,4 @@ Cómo ejecutarlo
 Tener instalado Python 3.
 Abrir la terminal en la carpeta del proyecto.
 Escribir:
-python ahorcado.py
+juego del ahorcado.py
