@@ -1,5 +1,8 @@
 Juego del Ahorcado
 
+Link del Video explicativo del proyecto del juego del ahorcado 
+https://drive.google.com/file/d/1oAzQiYZ-bdYrYRWBxjtEgTFF5yd4ByCi/view?usp=sharing 
+
 Proyecto integrador: El impacto de las nuevas tecnologías en la sociedad: desarrollo y proyección de soluciones informáticas
 
 Asignatura: Lógica de Programación 
